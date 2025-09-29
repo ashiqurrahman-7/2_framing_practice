@@ -1,0 +1,37 @@
+ .photo-frame{
+            width: 300px;
+            height: 300px;
+            border: 10px solid goldenrod;
+            border-radius: 20px;
+            position: relative;
+            margin: 10px;
+        }
+        .photo-frame .photo img{
+            width: 100%;
+        }
+        .photo-detail{
+            /* padding: 10px; */
+            text-align: justify;
+            position: absolute;
+             width: 300px;
+            height: 300px;
+            top: 0;
+            display: none;
+        }
+        .photo-frame:hover .photo-detail{
+            display: block;
+            background-color: rgb(206, 196, 65);
+        }
+        .photo-frame:hover .photo-detail h3 {
+            color: white;
+            background-color: black;
+            text-align: center;
+        }
+        .photo-frame:hover .photo-detail p{
+            color: white;
+        }
+
+        .photo-album{
+            display: flex;
+            flex-wrap: wrap;
+        }
